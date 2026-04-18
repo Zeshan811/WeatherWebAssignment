@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #e2e8f0;
+}
+
+/* Title */
+h2 {
+  text-align: center;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: white;
+}
+
+/* Buttons */
+#compareBtn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+}
+
+#toggleTemp {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+}
+
+/* Weather cards */
+#result1 div,
+#result2 div {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+
+  padding: 18px;
+  margin-top: 12px;
+  border-radius: 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* History box */
+#history {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 12px;
+  border-radius: 14px;
+
+  max-height: 200px;
+  overflow-y: auto;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* History items */
+#history li {
+  padding: 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 14px;
+  color: #e2e8f0;
+}
+
+/* Chart */
+canvas {
+  background: rgba(255, 255, 255, 0.08);
+  margin-top: 20px;
+  padding: 10px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+h2,
+h4 {
+  color: white;
+  text-align: center;
+
+  /* animation effect */
+  animation: glowText 2.5s ease-in-out infinite;
+}
+
+/* glowing animation */
+@keyframes glowText {
+  0% {
+    text-shadow:
+      0 0 5px #60a5fa,
+      0 0 10px #3b82f6;
+    transform: translateY(0px);
+  }
+
+  50% {
+    text-shadow:
+      0 0 15px #93c5fd,
+      0 0 25px #60a5fa;
+    transform: translateY(-2px);
+  }
+
+  100% {
+    text-shadow:
+      0 0 5px #60a5fa,
+      0 0 10px #3b82f6;
+    transform: translateY(0px);
+  }
+}
